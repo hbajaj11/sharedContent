@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "chapter": 1,
+  "audio": {
+    "url": "https://raw.githubusercontent.com/hbajaj11/sharedContent/master/gitaChanting/Chapter%201.m4a",
+    "durationMs": 612124,
+    "sizeBytes": 17597229,
+    "sha256": "6109654a4c1a209aa88fdf6bca03e43cd85a12c5d8b716c6ec544d999684b5fe"
+  },
+  "opening": {
+    "startMs": 0,
+    "endMs": 6190
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "startMs": 6190,
+      "endMs": 20190
+    },
+    {
+      "verse": 2,
+      "startMs": 20190,
+      "endMs": 34650
+    },
+    {
+      "verse": 3,
+      "startMs": 34650,
+      "endMs": 47130
+    },
+    {
+      "verse": 4,
+      "startMs": 47130,
+      "endMs": 59260
+    },
+    {
+      "verse": 5,
+      "startMs": 59260,
+      "endMs": 71210
+    },
+    {
+      "verse": 6,
+      "startMs": 71210,
+      "endMs": 83950
+    },
+    {
+      "verse": 7,
+      "startMs": 83950,
+      "endMs": 96490
+    },
+    {
+      "verse": 8,
+      "startMs": 96490,
+      "endMs": 108850
+    },
+    {
+      "verse": 9,
+      "startMs": 108850,
+      "endMs": 122000
+    },
+    {
+      "verse": 10,
+      "startMs": 122000,
+      "endMs": 134200
+    },
+    {
+      "verse": 11,
+      "startMs": 134200,
+      "endMs": 146340
+    },
+    {
+      "verse": 12,
+      "startMs": 146340,
+      "endMs": 158630
+    },
+    {
+      "verse": 13,
+      "startMs": 158630,
+      "endMs": 170500
+    },
+    {
+      "verse": 14,
+      "startMs": 170500,
+      "endMs": 183060
+    },
+    {
+      "verse": 15,
+      "startMs": 183060,
+      "endMs": 195530
+    },
+    {
+      "verse": 16,
+      "startMs": 195530,
+      "endMs": 206900
+    },
+    {
+      "verse": 17,
+      "startMs": 206900,
+      "endMs": 219690
+    },
+    {
+      "verse": 18,
+      "startMs": 219690,
+      "endMs": 231660
+    },
+    {
+      "verse": 19,
+      "startMs": 231660,
+      "endMs": 243100
+    },
+    {
+      "verse": 20,
+      "startMs": 243100,
+      "endMs": 255360
+    },
+    {
+      "verse": 21,
+      "startMs": 255360,
+      "endMs": 269410
+    },
+    {
+      "verse": 22,
+      "startMs": 269410,
+      "endMs": 281710
+    },
+    {
+      "verse": 23,
+      "startMs": 281710,
+      "endMs": 294570
+    },
+    {
+      "verse": 24,
+      "startMs": 294570,
+      "endMs": 309011
+    },
+    {
+      "verse": 25,
+      "startMs": 309011,
+      "endMs": 320820
+    },
+    {
+      "verse": 26,
+      "startMs": 320820,
+      "endMs": 333790
+    },
+    {
+      "verse": 27,
+      "startMs": 333790,
+      "endMs": 346370
+    },
+    {
+      "verse": 28,
+      "startMs": 346370,
+      "endMs": 359500
+    },
+    {
+      "verse": 29,
+      "startMs": 359500,
+      "endMs": 370680
+    },
+    {
+      "verse": 30,
+      "startMs": 370680,
+      "endMs": 382220
+    },
+    {
+      "verse": 31,
+      "startMs": 382220,
+      "endMs": 393250
+    },
+    {
+      "verse": 32,
+      "startMs": 393250,
+      "endMs": 405270
+    },
+    {
+      "verse": 33,
+      "startMs": 405270,
+      "endMs": 417770
+    },
+    {
+      "verse": 34,
+      "startMs": 417770,
+      "endMs": 430990
+    },
+    {
+      "verse": 35,
+      "startMs": 430990,
+      "endMs": 442720
+    },
+    {
+      "verse": 36,
+      "startMs": 442720,
+      "endMs": 455680
+    },
+    {
+      "verse": 37,
+      "startMs": 455680,
+      "endMs": 467850
+    },
+    {
+      "verse": 38,
+      "startMs": 467850,
+      "endMs": 479530
+    },
+    {
+      "verse": 39,
+      "startMs": 479530,
+      "endMs": 491410
+    },
+    {
+      "verse": 40,
+      "startMs": 491410,
+      "endMs": 503200
+    },
+    {
+      "verse": 41,
+      "startMs": 503200,
+      "endMs": 515674
+    },
+    {
+      "verse": 42,
+      "startMs": 515674,
+      "endMs": 527460
+    },
+    {
+      "verse": 43,
+      "startMs": 527460,
+      "endMs": 540397
+    },
+    {
+      "verse": 44,
+      "startMs": 540397,
+      "endMs": 551913
+    },
+    {
+      "verse": 45,
+      "startMs": 551913,
+      "endMs": 563495
+    },
+    {
+      "verse": 46,
+      "startMs": 563495,
+      "endMs": 575756
+    },
+    {
+      "verse": 47,
+      "startMs": 575756,
+      "endMs": 589912
+    }
+  ],
+  "closing": {
+    "startMs": 589912,
+    "endMs": 612124
+  }
+}

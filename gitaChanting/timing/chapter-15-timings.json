@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "chapter": 15,
+  "audio": {
+    "url": "https://raw.githubusercontent.com/hbajaj11/sharedContent/master/gitaChanting/Chapter%2015.m4a",
+    "durationMs": 220334,
+    "sizeBytes": 6261934,
+    "sha256": "add3b1adcb155aaf91b89cc9d2fd81bffea93cde87173800c161066193463241"
+  },
+  "opening": {
+    "startMs": 0,
+    "endMs": 4920
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "startMs": 4920,
+      "endMs": 16780
+    },
+    {
+      "verse": 2,
+      "startMs": 16780,
+      "endMs": 29336
+    },
+    {
+      "verse": 3,
+      "startMs": 29336,
+      "endMs": 40903
+    },
+    {
+      "verse": 4,
+      "startMs": 40903,
+      "endMs": 52283
+    },
+    {
+      "verse": 5,
+      "startMs": 52283,
+      "endMs": 64558
+    },
+    {
+      "verse": 6,
+      "startMs": 64558,
+      "endMs": 73409
+    },
+    {
+      "verse": 7,
+      "startMs": 73409,
+      "endMs": 82187
+    },
+    {
+      "verse": 8,
+      "startMs": 82187,
+      "endMs": 91568
+    },
+    {
+      "verse": 9,
+      "startMs": 91568,
+      "endMs": 100491
+    },
+    {
+      "verse": 10,
+      "startMs": 100491,
+      "endMs": 109679
+    },
+    {
+      "verse": 11,
+      "startMs": 109679,
+      "endMs": 118964
+    },
+    {
+      "verse": 12,
+      "startMs": 118964,
+      "endMs": 128201
+    },
+    {
+      "verse": 13,
+      "startMs": 128201,
+      "endMs": 137968
+    },
+    {
+      "verse": 14,
+      "startMs": 137968,
+      "endMs": 146939
+    },
+    {
+      "verse": 15,
+      "startMs": 146939,
+      "endMs": 158755
+    },
+    {
+      "verse": 16,
+      "startMs": 158755,
+      "endMs": 167510
+    },
+    {
+      "verse": 17,
+      "startMs": 167510,
+      "endMs": 176360
+    },
+    {
+      "verse": 18,
+      "startMs": 176360,
+      "endMs": 184777
+    },
+    {
+      "verse": 19,
+      "startMs": 184777,
+      "endMs": 193500
+    },
+    {
+      "verse": 20,
+      "startMs": 193500,
+      "endMs": 202309
+    }
+  ],
+  "closing": {
+    "startMs": 202309,
+    "endMs": 220334
+  }
+}

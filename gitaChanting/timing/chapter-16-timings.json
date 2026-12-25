@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "chapter": 16,
+  "audio": {
+    "url": "https://raw.githubusercontent.com/hbajaj11/sharedContent/master/gitaChanting/Chapter%2016.m4a",
+    "durationMs": 251774,
+    "sizeBytes": 7219402,
+    "sha256": "534a68b1ae066be0b2b40fe975e724bf40d318c5de9d2fde902d079c36f1629c"
+  },
+  "opening": {
+    "startMs": 0,
+    "endMs": 4350
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "startMs": 4350,
+      "endMs": 15376
+    },
+    {
+      "verse": 2,
+      "startMs": 15376,
+      "endMs": 24750
+    },
+    {
+      "verse": 3,
+      "startMs": 24750,
+      "endMs": 33530
+    },
+    {
+      "verse": 4,
+      "startMs": 33530,
+      "endMs": 43052
+    },
+    {
+      "verse": 5,
+      "startMs": 43052,
+      "endMs": 52215
+    },
+    {
+      "verse": 6,
+      "startMs": 52215,
+      "endMs": 61729
+    },
+    {
+      "verse": 7,
+      "startMs": 61729,
+      "endMs": 70731
+    },
+    {
+      "verse": 8,
+      "startMs": 70731,
+      "endMs": 79390
+    },
+    {
+      "verse": 9,
+      "startMs": 79390,
+      "endMs": 88628
+    },
+    {
+      "verse": 10,
+      "startMs": 88628,
+      "endMs": 98458
+    },
+    {
+      "verse": 11,
+      "startMs": 98458,
+      "endMs": 107896
+    },
+    {
+      "verse": 12,
+      "startMs": 107896,
+      "endMs": 118693
+    },
+    {
+      "verse": 13,
+      "startMs": 118693,
+      "endMs": 127080
+    },
+    {
+      "verse": 14,
+      "startMs": 127080,
+      "endMs": 136540
+    },
+    {
+      "verse": 15,
+      "startMs": 136540,
+      "endMs": 146955
+    },
+    {
+      "verse": 16,
+      "startMs": 146955,
+      "endMs": 156190
+    },
+    {
+      "verse": 17,
+      "startMs": 156190,
+      "endMs": 166070
+    },
+    {
+      "verse": 18,
+      "startMs": 166070,
+      "endMs": 176100
+    },
+    {
+      "verse": 19,
+      "startMs": 176100,
+      "endMs": 185140
+    },
+    {
+      "verse": 20,
+      "startMs": 185140,
+      "endMs": 195164
+    },
+    {
+      "verse": 21,
+      "startMs": 195164,
+      "endMs": 204290
+    },
+    {
+      "verse": 22,
+      "startMs": 204290,
+      "endMs": 213596
+    },
+    {
+      "verse": 23,
+      "startMs": 213596,
+      "endMs": 222145
+    },
+    {
+      "verse": 24,
+      "startMs": 222145,
+      "endMs": 232263
+    }
+  ],
+  "closing": {
+    "startMs": 232263,
+    "endMs": 251774
+  }
+}
